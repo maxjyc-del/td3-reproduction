@@ -1,6 +1,6 @@
-# TD3 재현과 검증
+# TD3 재현과 검증 (강화학습개론 수업 프로젝트)
 
-Fujimoto et al., "Addressing Function Approximation Error in Actor-Critic Methods" (ICML 2018, [arXiv:1802.09477](https://arxiv.org/abs/1802.09477))의 재현 프로젝트입니다. 강화학습개론 수업 과제로 진행했습니다.
+Fujimoto et al., "Addressing Function Approximation Error in Actor-Critic Methods" (ICML 2018, [arXiv:1802.09477](https://arxiv.org/abs/1802.09477))의 재현 프로젝트입니다. 
 
 | 장 | 질문 | 노트북 |
 |---|---|---|
