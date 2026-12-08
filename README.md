@@ -11,12 +11,15 @@ Fujimoto et al., "Addressing Function Approximation Error in Actor-Critic Method
 ## 폴더 구조
 
 ```
-td3.py          TD3, DDPG, AHE, ablation, DQ-AC, DDQN-AC, SAC를 플래그로 표현하는 학습 코드 (실행 1회 = 설정 1개 × seed 1개)
-utils.py        병렬 실행, 결과 로드, 통계(95% CI, IQM, Welch t-검정), 그래프
-evaluate.py     학습된 정책을 불러와 평가
-models/         학습된 정책 (실행 132개)
-notebooks/      장별 노트북 (Colab에서 실행, 출력 포함)
-figures/        노트북이 저장한 그림과 표 (chapter1 ~ 3)
+td3-reproduction/
+├── README.md
+├── requirements.txt
+├── td3.py            학습 코드 (TD3, DDPG, AHE, ablation, DQ-AC, DDQN-AC, SAC)
+├── utils.py          병렬 실행, 결과 로드, 통계, 그래프
+├── evaluate.py       학습된 정책을 불러와 평가
+├── notebooks/        장별 노트북 ch1 ~ ch3 (Colab, 출력 포함)
+├── figures/          장별 그림과 CSV (chapter1 ~ 3)
+└── models/           학습된 정책 132개 (약 77MB)
 ```
 
 ## 실행 방법
