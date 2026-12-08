@@ -1,0 +1,3 @@
+variant,early,late
+bootstrap (default),1.2 ± 6.9,-0.6 ± 3.3
+truncation=terminal,2.5 ± 11.6,-1.2 ± 3.7

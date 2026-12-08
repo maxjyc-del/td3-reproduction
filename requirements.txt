@@ -1,0 +1,6 @@
+gymnasium[mujoco]>=1.0
+torch
+numpy
+pandas
+scipy
+matplotlib
