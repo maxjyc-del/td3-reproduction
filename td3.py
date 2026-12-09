@@ -31,7 +31,7 @@ TD3 계열 플래그
   DQ-AC      --algo dqac --tps 0 --delay 1 (Fig 2)  /  --algo dqac --tps 1 --delay 2 (Table 2)
 
 공통 옵션
-  --truncation_as_terminal 1   시간 제한 종료도 진짜 종료로 저장 (수업 ex020 방식)       [3-1]
+  --truncation_as_terminal 1   시간 제한 종료도 진짜 종료로 저장        [3-1]
   --qtrace 1                   평가 첫 에피소드의 시점별 Q값과 실제 할인 수익을 기록       [3-1]
   --fixed_actor PATH           (td3 전용) actor를 불러와 고정하고 critic만 학습            [1-4]
                                DDPG와 함께 쓰면 고정 actor에는 원래 관측, critic에는 정규화 관측을 넣는다
@@ -369,7 +369,7 @@ class OUNoise:
 
 
 class GaussianActor(nn.Module):
-    """SAC 정책: tanh로 범위를 제한한 Gaussian (수업 슬라이드 29~30)."""
+    """SAC 정책: tanh로 범위를 제한한 Gaussian."""
 
     def __init__(self, obs_dim, act_dim, max_action, hidden):
         super().__init__()
@@ -648,7 +648,7 @@ class DQACAgent:
 
 
 class SACAgent:
-    """Soft Actor-Critic (수업 슬라이드 26~33, ex021과 같은 목적함수).
+    """Soft Actor-Critic.
        critic 목표값: y = r + γ (min Q'(s', ã') − α log π(ã'|s')),  ã' ~ π(·|s')
        actor: α log π(a|s) − min Q(s, a) 최소화
        --auto_alpha 1이면 목표 엔트로피 −|A|로 α를 자동 튜닝 (Haarnoja et al., arXiv:1812.05905)
